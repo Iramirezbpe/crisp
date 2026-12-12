@@ -1,3 +1,5 @@
 # Crisp Space Cleaning
 
-The `render-release` branch serves the Crisp Space Cleaning website from `site/` on Render. The `/book/` page embeds the company's BookingKoala Home Cleaning form. The `/quote/` and `/commercial-quote/` pages embed its Inquiry Form. Each page includes a direct link to its customer form.
+Render serves the static export in `site/` from the `render-release` branch in the Crisps workspace.
+
+The home booking page at `/book/` embeds Crisp Space’s BookingKoala Home Cleaning Form 2. Its package finder matches the serviced rooms and heated area to the native checkout packages. The general home, commercial and vacation rental inquiry pages at `/quote/`, `/commercial-quote/` and `/turnover-quote/` connect to the tenant’s Inquiry Form. Customers can also open each form directly in BookingKoala.

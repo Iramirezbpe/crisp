@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/3u58f-f1zfpti.css","style"]
+:HL["/_next/static/chunks/3810z7duuk7gy.css","style"]
 :HL["/logo.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"quote","h":96,"c":"$Q2"}]]
-0:{"b":"6AYhHmyH3NNiKgSZyGXmz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JEcjhqWc23tRHsK3XFshz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
